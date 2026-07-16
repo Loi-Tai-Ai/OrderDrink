@@ -1,0 +1,6 @@
+<resources>
+    <color name="teal_primary">#2E7D6B</color>
+    <color name="teal_dark">#1B5245</color>
+    <color name="background_light">#FAFAFA</color>
+    <color name="white">#FFFFFF</color>
+</resources>
